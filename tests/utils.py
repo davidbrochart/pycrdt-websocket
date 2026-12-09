@@ -5,6 +5,7 @@ from functools import partial
 from socket import socket
 
 import pytest
+from anycorn import Config, serve
 from anyio import (
     Event,
     Lock,
@@ -12,7 +13,6 @@ from anyio import (
     create_task_group,
     get_cancelled_exc_class,
 )
-from anycorn import Config, serve
 from httpx2 import AsyncClient
 
 from pycrdt import Array, Doc, Provider
