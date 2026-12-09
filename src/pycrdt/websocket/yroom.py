@@ -203,8 +203,8 @@ class YRoom:
                     if task_group.cancel_scope.cancel_called:
                         return
                     update = event.update
-                    # broadcast internal ydoc's update to all clients, that includes changes from the
-                    # clients and changes from the backend (out-of-band changes)
+                    # broadcast internal ydoc's update to all clients, that includes changes from
+                    # the clients and changes from the backend (out-of-band changes)
                     if self.clients:
                         message = create_update_message(update)
                         for client in self.clients:
