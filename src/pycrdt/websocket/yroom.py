@@ -208,7 +208,9 @@ class YRoom:
                     if self.clients:
                         message = create_update_message(update)
                         for client in self.clients:
-                            self.log.debug("Sending Y update to client with endpoint: %s", client.path)
+                            self.log.debug(
+                                "Sending Y update to client with endpoint: %s", client.path
+                            )
                             task_group.start_soon(self._send_to_client, client, message)
                     if self.ystore:
                         try:
